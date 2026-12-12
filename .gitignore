@@ -1,0 +1,22 @@
+# Dependencies and build output
+node_modules/
+build/
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.factorypath
+.settings/
+
+# Archives and secrets
+*.zip
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
